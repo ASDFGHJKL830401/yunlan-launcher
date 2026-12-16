@@ -1,6 +1,6 @@
 {
   "version": "1.0.23",
-  "jar": "https://ghfast.top/https://github.com/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.0.23/YunLanLauncher-1.0.23.jar",
+  "jar": "https://github.com/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.0.23/YunLanLauncher-1.0.23.jar",
   "jarsha1": "cdc2e983857721d1070b740bc8fdbb4769b1bbbd",
   "notes": "云澜启动器 1.0.23：修复 Java 查找与下载；支持识别 HMCL 下载的 Java；下载改多源动态解析"
 }
