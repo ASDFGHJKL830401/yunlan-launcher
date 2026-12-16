@@ -1,6 +1,6 @@
 {
-  "version": "1.0.24",
-  "jar": "https://github.com/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.0.24/YunLanLauncher-1.0.24.jar",
-  "jarsha1": "c8b1f89676e65772db79609a7d96ae8480e39747",
-  "notes": "云澜启动器 1.0.24：服务器列表改从传家宝中转读取（/yunlan/servers.json），服务器地址与整合包地址可由列表动态下发"
+  "version": "1.0.25",
+  "jar": "https://chuanjiabao.tail7d89fa.ts.net/yunlan/gh/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.0.25/YunLanLauncher-1.0.25.jar",
+  "jarsha1": "e6070808f1dc479d546dd55566facb4a9b580776",
+  "notes": "云澜启动器 1.0.25：原版进服地址改为启动时从传家宝列表动态读取（quickPlay）；更新包改走传家宝中转"
 }
