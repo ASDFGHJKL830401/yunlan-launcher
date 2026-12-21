@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "jar": "https://chuanjiabao.tail7d89fa.ts.net/yunlan/gh/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.1.1/YunLanLauncher-1.1.1.jar",
-  "jarsha1": "437ae295730a47726f9db4ba3bfd8cdf71291e14",
-  "notes": "云澜启动器 1.1.1：内置 CurseForge 授权，模组/整合包可直接在启动器内搜索下载"
+  "version": "1.1.3",
+  "jar": "https://sutang.dpdns.org/yunlan/gh/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.1.3/YunLanLauncher-1.1.3.jar",
+  "jarsha1": "07ef77283cc7680001f319f9dc717a9f2dc6612d",
+  "notes": "云澜启动器 1.1.3：窗口和 EXE 图标换成云澜 logo，不再显示 HMCL"
 }
