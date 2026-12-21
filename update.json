@@ -1,6 +1,6 @@
 {
-  "version": "1.1.3",
-  "jar": "https://sutang.dpdns.org/yunlan/gh/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.1.3/YunLanLauncher-1.1.3.jar",
-  "jarsha1": "07ef77283cc7680001f319f9dc717a9f2dc6612d",
-  "notes": "云澜启动器 1.1.3：窗口和 EXE 图标换成云澜 logo，不再显示 HMCL"
+  "version": "1.1.4",
+  "jar": "https://sutang.dpdns.org/yunlan/gh/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.1.4/YunLanLauncher-1.1.4.jar",
+  "jarsha1": "7eda828830a209cce70f84b9b6d635401764a45a",
+  "notes": "云澜启动器 1.1.4：图标改回原版云澜图标（1.1.3 误用官网方块 logo）；EXE 图标和版本信息仍为云澜启动器"
 }
