@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "jar": "https://sutang.dpdns.org/yunlan/gh/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.1.4/YunLanLauncher-1.1.4.jar",
-  "jarsha1": "7eda828830a209cce70f84b9b6d635401764a45a",
-  "notes": "云澜启动器 1.1.4：图标改回原版云澜图标（1.1.3 误用官网方块 logo）；EXE 图标和版本信息仍为云澜启动器"
+  "version": "1.1.5",
+  "jar": "https://sutang.dpdns.org/yunlan/gh/ASDFGHJKL830401/yunlan-launcher/releases/download/launcher-v1.1.5/YunLanLauncher-1.1.5.jar",
+  "jarsha1": "92d7c8114337971c67a44cdb96550f7c6b179f3c",
+  "notes": "云澜启动器 1.1.5：修复 EXE 权限问题；EXE 图标云澜原版图标，窗口图标恢复原版"
 }
